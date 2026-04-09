@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>112 Days Growth Marketing | GrowUp Business Partner</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        html { scroll-behavior: smooth; }
+        .glass-morphism { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.2); }
+        .phase-card:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+        .blue-gradient { background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%); }
+
+  
+
+@media (max-width: 768px) {
+    /* அனைத்து பட்டன்களையும் பிளாக் எலிமெண்டாக மாற்றுதல் */
+    section a, 
+    div a, 
+    .bg-blue-900 a {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        width: 100% !important; /* முழு அகலம் */
+        max-width: 340px !important; /* மிக நீளமாகாமல் தடுக்க */
+        margin: 12px auto !important; /* பட்டன்களுக்கு இடையே இடைவெளி */
+        padding: 14px 10px !important;
+        font-size: 16px !important;
+        text-align: center !important;
+        white-space: normal !important;
+        height: auto !important;
+        border-radius: 8px !important;
+    }
+
+    /* பட்டன் கண்டெய்னர் (Container) சரிசெய்தல் */
+    .flex.justify-center.gap-4, 
+    .flex.space-x-4 {
+        flex-direction: column !important; /* பட்டன்களை மேலிருந்து கீழாக அடுக்கும் */
+        align-items: center !important;
+        gap: 0 !important; /* பழைய இடைவெளியை நீக்கும் */
+    }
+
+    /* நீல நிற பாக்ஸில் உள்ள பட்டனைத் தனியாகத் தெரியப்படுத்துதல் */
+    .bg-blue-900 a {
+        background-color: #ffffff !important;
+        color: #1e3a8a !important;
+        font-weight: bold !important;
+    }
+
+    /* பட்டனுக்குள் இருக்கும் சிறிய எழுத்துக்கள் (Span) */
+    a span {
+        display: block !important;
+        font-size: 13px !important;
+        margin-top: 4px !important;
+    }
+}
+</style>
+
+</head>
+<body class="bg-gray-100 font-sans">
+
+    <nav class="bg-white p-4 shadow-md flex justify-between items-center px-4 md:px-12 sticky top-0 z-50">
+        <div class="flex items-center">
+            <img src="assets/images/logo.jpeg" alt="GrowUp Business Partner Logo" class="h-12 w-auto"> 
+        </div>
+        <div class="hidden md:flex space-x-6">
+            <a href="tel:+94779029696" class="text-blue-900 font-bold flex items-center gap-1 hover:text-blue-600">
+                <i class="fas fa-phone"></i> +94 77 902 9696
+            </a>
+            <a href="#consultation" class="bg-blue-700 text-white px-6 py-2 rounded-full font-bold hover:bg-blue-800 transition shadow-md">Free Consultation</a>
+        </div>
+    </nav>
+
+    <header class="py-16 px-6 md:px-12 bg-blue-50">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2 text-left">
+                <h1 class="text-4xl md:text-6xl font-extrabold text-blue-950 mb-6 leading-tight">
+    நீங்களே எல்லாத்தையும் பாத்துக்கணும்னு <br>
+    <span class="text-blue-700 italic underline">இனிமேல் இல்ல.</span>
+</h1>
+<p class="text-xl mb-8 text-gray-700">
+    உங்க பிசினஸ் உங்களை இயக்குதா, நீங்க பிசினஸை இயக்குறீங்களா? 112 நாட்களில் system வையுங்க — நீங்க இல்லாம business ஓடட்டும்.
+</p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#consultation" class="blue-gradient text-white px-8 py-4 rounded-lg font-bold text-lg shadow-lg hover:scale-105 transition-transform text-center">
+
+                        Get Free Consultation
+                    </a>
+                    <a href="#plans" class="border-2 border-blue-800 text-blue-800 px-8 py-4 rounded-lg font-bold text-lg hover:bg-blue-100 transition text-center">
+                        View Plans
+                    </a>
+                </div>
+            </div>
+            <div class="md:w-1/2 w-full">
+               <div class="shadow-2xl rounded-xl overflow-hidden border-4 border-white">
+                    <div class="aspect-video w-full bg-black">
+                        <video controls class="w-full h-full object-cover">
+                            <source src="assets/videos/my video.mp4" type="video/mp4">
+                            உங்கள் பிரவுசர் வீடியோவை ஆதரிக்கவில்லை.
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+   <section class="py-16 px-6 bg-white">
+    <div class="max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-4 text-blue-900">உண்மையா சொல்லுங்க...</h2>
+        <p class="text-center text-gray-600 mb-12 text-lg italic">இந்த மாதிரி feel ஆகுதா? இல்லன்னு சொன்னீங்களா? சரி, கொஞ்சம் யோசிங்க...</p>
+        
+        <div class="grid md:grid-cols-2 lg:grid-cols-2 gap-8">
+            <div class="bg-gray-50 p-8 rounded-xl shadow-sm border-l-4 border-red-500">
+                <h3 class="font-bold text-xl mb-4 text-red-600">😮‍💨 "நான் இல்லன்னா எல்லாம் நிக்கும்"</h3>
+                <p class="text-gray-600 leading-relaxed">
+                    ஒரு நாள் கூட leave எடுக்க முடியாம, phone கீழ வைக்க பயமா இருக்கா? 
+                    <span class="block mt-2 font-semibold">இது business இல்ல, self-employment.</span>
+                </p>
+            </div>
+
+            <div class="bg-gray-50 p-8 rounded-xl shadow-sm border-l-4 border-orange-500">
+                <h3 class="font-bold text-xl mb-4 text-orange-600">🤯 "எல்லாரும் என்னையே கேக்கிறாங்க"</h3>
+                <p class="text-gray-600 leading-relaxed">
+                    Staff ஒரு சிறிய decision-க்கு கூட உங்களை கேக்கிறாங்களா? 
+                    <span class="block mt-2 font-semibold">SOP இல்லன்னா இது தான் நடக்கும்.</span>
+                </p>
+            </div>
+
+            <div class="bg-gray-50 p-8 rounded-xl shadow-sm border-l-4 border-purple-500">
+                <h3 class="font-bold text-xl mb-4 text-purple-600">📊 "பிசினஸ் நிலவரம் தெரியல"</h3>
+                <p class="text-gray-600 leading-relaxed">
+                    கையில பணம் இருக்கா profit இருக்கான்னு clear-ஆ தெரியலன்னா, 
+                    <span class="block mt-2 font-semibold">எந்த direction-ல போறீங்கன்னே தெரியாம drive பண்றீங்க.</span>
+                </p>
+            </div>
+
+            <div class="bg-gray-50 p-8 rounded-xl shadow-sm border-l-4 border-blue-500">
+                <h3 class="font-bold text-xl mb-4 text-blue-600">🔁 "Same mistake மீண்டும் மீண்டும்"</h3>
+                <p class="text-gray-600 leading-relaxed">
+                    Process fix பண்ணாத இடத்துல எத்தனை staff மாறினாலும் அதே பிரச்சனை வருது. 
+                    <span class="block mt-2 font-semibold">System இல்லன்னா இப்படித்தான்.</span>
+                </p>
+            </div>
+        </div>
+
+        <div class="text-center mt-12">
+            <a href="#consultation" class="bg-blue-800 text-white px-8 py-3 rounded-lg font-bold hover:bg-blue-900 transition shadow-md">
+                எனது சிக்கல்களுக்கு தீர்வு வேண்டும் - Free Consultation
+            </a>
+        </div>
+    </div>
+</section>
+
+    <section class="py-20 px-6 bg-blue-900 text-white">
+    <div class="max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-4">112 நாட்கள் என்ன நடக்கும்?</h2>
+        <p class="text-center text-blue-200 mb-16 max-w-3xl mx-auto text-lg">
+            Step-by-step-ஆ உங்க பிசினஸை மாத்துவோம். வெறும் advice மட்டும் இல்ல — நாங்களே உங்களோட இறங்கி வேலை பண்ணுவோம்.
+        </p>
+        
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="relative p-6 bg-blue-800/50 rounded-lg border border-blue-700">
+                <div class="absolute -top-4 left-4 bg-white text-blue-900 w-8 h-8 rounded-full flex items-center justify-center font-bold">01</div>
+                <h4 class="font-bold mb-3 text-blue-200">பிசினஸ் Diagnosis</h4>
+                <p class="text-sm leading-relaxed">என்ன நடக்குதுன்னு புரிஞ்சுக்காம fix பண்ண முடியாது. முதல்ல problem-ஐ சரியா கண்டுபிடிப்போம்.</p>
+            </div>
+
+            <div class="relative p-6 bg-blue-800/50 rounded-lg border border-blue-700">
+                <div class="absolute -top-4 left-4 bg-white text-blue-900 w-8 h-8 rounded-full flex items-center justify-center font-bold">02</div>
+                <h4 class="font-bold mb-3 text-blue-200">System உருவாக்கம்</h4>
+                <p class="text-sm leading-relaxed">உங்க business-க்கு ஏற்ற SOP, checklist, manuals — staff படிச்சே வேலை செய்யணும்.</p>
+            </div>
+
+            <div class="relative p-6 bg-blue-800/50 rounded-lg border border-blue-700">
+                <div class="absolute -top-4 left-4 bg-white text-blue-900 w-8 h-8 rounded-full flex items-center justify-center font-bold">03</div>
+                <h4 class="font-bold mb-3 text-blue-200">KPI Dashboard</h4>
+                <p class="text-sm leading-relaxed">எந்த number பாத்தா business health தெரியும்னு set பண்ணுவோம். Guesswork இனி இருக்காது.</p>
+            </div>
+
+            <div class="relative p-6 bg-blue-800/50 rounded-lg border border-blue-700">
+                <div class="absolute -top-4 left-4 bg-white text-blue-900 w-8 h-8 rounded-full flex items-center justify-center font-bold">04</div>
+                <h4 class="font-bold mb-3 text-blue-200">வளர்ச்சி Strategy</h4>
+                <p class="text-sm leading-relaxed">System ready ஆனதும் அடுத்த கட்ட விற்பனை மற்றும் ஆட்டோமேஷன் திட்டமிடல்.</p>
+            </div>
+        </div>
+    </div>
+
+            </div>
+            <div class="mt-12 text-center p-8 bg-white/10 border border-white/20 rounded-2xl">
+                <h3 class="text-2xl font-bold mb-4">🚀 112 Days Success Structure</h3>
+                <p class="mb-6">4 முக்கிய தூண்கள்: People | Process | Performance | Profit</p>
+                <a href="#consultation" class="bg-white text-blue-900 px-8 py-3 rounded-full font-bold hover:bg-gray-100 transition">இப்போதே தொடங்குங்கள் - Free Consultation</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-12 bg-white border-y">
+        <div class="max-w-4xl mx-auto text-center px-6">
+            <h3 class="text-2xl font-bold text-blue-900 mb-6">கூடுதல் சலுகைகள் (Bonus)</h3>
+            <div class="grid md:grid-cols-2 gap-6 text-left">
+                <div class="flex items-start gap-3 bg-blue-50 p-4 rounded-lg shadow-sm">
+                    <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                    <div><span class="font-bold">25% OFF:</span> முழுத் தொகையை செலுத்துபவர்களுக்கு சிறப்புத் தள்ளுபடி.</div>
+                </div>
+                <div class="flex items-start gap-3 bg-blue-50 p-4 rounded-lg shadow-sm">
+                    <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                    <div><span class="font-bold">6 Months Support:</span> பிசினஸ் ஆலோசனையும் தொழில்நுட்ப உதவியும்.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="plans" class="py-20 px-6 bg-gray-50">
+        <h2 class="text-3xl font-bold text-center mb-16 text-blue-900">GrowUp Business Transformation Plans</h2>
+        <div class="grid lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
+            
+            <div class="border rounded-2xl p-8 hover:shadow-2xl transition bg-white flex flex-col">
+                <h3 class="text-xl font-bold mb-2">FOUNDATION BUILDER</h3>
+                <p class="text-gray-500 text-sm mb-6 italic text-center">சிறு வணிகங்களுக்கு ஏற்றது</p>
+                <div class="text-2xl font-bold text-blue-900 mb-2">LKR 100,000</div>
+                <div class="text-sm text-gray-500 mb-4">தவணை: LKR 25,000 × 4</div>
+                <div class="bg-green-100 text-green-800 text-xs font-bold p-2 rounded mb-6">Single Pay: LKR 75,000 (Save LKR 25,000)</div>
+                <ul class="text-sm space-y-3 mb-8 flex-grow">
+                    <li><i class="fas fa-check text-blue-600 mr-2"></i> Social Media Setup</li>
+                    <li><i class="fas fa-check text-blue-600 mr-2"></i> 20 High-Quality Posters</li>
+                    <li><i class="fas fa-check text-blue-600 mr-2"></i> 8 Strategic Reels</li>
+                    <li><i class="fas fa-check text-blue-600 mr-2"></i> GMB Setup</li>
+                    <li><i class="fas fa-check text-blue-600 mr-2"></i> Meta Ads Setup</li>
+                </ul>
+                <a href="#consultation" class="w-full text-center border-2 border-blue-900 text-blue-900 py-3 rounded-lg font-bold hover:bg-blue-900 hover:text-white transition">Choose Plan & Get Free Consultation</a>
+            </div>
+
+            <div class="border-4 border-blue-600 rounded-2xl p-8 shadow-xl bg-white relative flex flex-col transform scale-105">
+                <span class="absolute -top-4 left-1/2 -translate-x-1/2 bg-blue-600 text-white px-4 py-1 rounded-full text-xs font-bold uppercase">Popular Choice</span>
+                <h3 class="text-xl font-bold mb-2">SYSTEMIZED PLAN</h3>
+                <p class="text-gray-500 text-sm mb-6 italic text-center">முறையான கட்டமைப்பிற்கு</p>
+                <div class="text-2xl font-bold text-blue-900 mb-2">LKR 160,000</div>
+                <div class="text-sm text-gray-500 mb-4">தவணை: LKR 40,000 × 4</div>
+                <div class="bg-green-100 text-green-800 text-xs font-bold p-2 rounded mb-6">Single Pay: LKR 120,000 (Save LKR 40,000)</div>
+                <ul class="text-sm space-y-3 mb-8 flex-grow">
+                    <li class="font-bold text-blue-700 underline mb-2">Foundation Features +</li>
+                    <li><i class="fas fa-check text-blue-600 mr-2"></i> 32 Posters & 20 Reels</li>
+                    <li><i class="fas fa-check text-blue-600 mr-2"></i> SOP Book Design</li>
+                    <li><i class="fas fa-check text-blue-600 mr-2"></i> Staff Training</li>
+                    <li><i class="fas fa-check text-blue-600 mr-2"></i> 48-Hour Business Audit</li>
+                </ul>
+                <a href="#consultation" class="w-full text-center blue-gradient text-white py-3 rounded-lg font-bold hover:shadow-lg transition">Choose Plan & Get Free Consultation</a>
+            </div>
+
+            <div class="border rounded-2xl p-8 hover:shadow-2xl transition bg-white flex flex-col">
+                <h3 class="text-xl font-bold mb-2">AUTOPILOT PLAN</h3>
+                <p class="text-gray-500 text-sm mb-6 italic text-center">முழுமையான ஆட்டோமேஷன்</p>
+                <div class="text-2xl font-bold text-blue-900 mb-2">LKR 240,000</div>
+                <div class="text-sm text-gray-500 mb-4">தவணை: LKR 60,000 × 4</div>
+                <div class="bg-green-100 text-green-800 text-xs font-bold p-2 rounded mb-6">Single Pay: LKR 180,000 (Save LKR 60,000)</div>
+                <ul class="text-sm space-y-3 mb-8 flex-grow">
+                    <li class="font-bold text-blue-700 underline mb-2">Systemized Features +</li>
+                    <li><i class="fas fa-check text-blue-600 mr-2"></i> Professional Website (5 Pages)</li>
+                    <li><i class="fas fa-check text-blue-600 mr-2"></i> KPI Tracking System</li>
+                    <li><i class="fas fa-check text-blue-600 mr-2"></i> Advanced Ads Strategy</li>
+                    <li><i class="fas fa-check text-blue-600 mr-2"></i> 6 Months Audit Support</li>
+                </ul>
+                <a href="#consultation" class="w-full text-center border-2 border-blue-900 text-blue-900 py-3 rounded-lg font-bold hover:bg-blue-900 hover:text-white transition">Choose Plan & Get Free Consultation</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="consultation" class="py-20 px-6 bg-blue-50">
+        <div class="max-w-4xl mx-auto bg-white p-8 md:p-12 rounded-3xl shadow-xl border-t-8 border-blue-600">
+            <h2 class="text-3xl font-bold text-center mb-4 text-blue-900">இலவச பிசினஸ் ஆலோசனை</h2>
+            <p class="text-center text-gray-600 mb-10">கீழே உள்ள விவரங்களை நிரப்பி உங்கள் பிசினஸ் வளர்ச்சியைத் தொடங்குங்கள்.</p>
+            
+            <form id="whatsappForm" class="space-y-6">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm font-bold mb-2 text-gray-700">பெயர் (Name)</label>
+                        <input type="text" id="name" name="name" required class="w-full border border-gray-300 p-3 rounded-lg focus:ring-2 focus:ring-blue-500 outline-none" placeholder="உங்கள் பெயர்">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold mb-2 text-gray-700">பிசினஸ் பெயர் (Business Name)</label>
+                        <input type="text" id="bname" name="business_name" required class="w-full border border-gray-300 p-3 rounded-lg focus:ring-2 focus:ring-blue-500 outline-none" placeholder="உங்கள் பிசினஸ் பெயர்">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-sm font-bold mb-2 text-gray-700">பிசினஸ் வகை (Business Type)</label>
+                    <select id="btype" name="business_type" required class="w-full border border-gray-300 p-3 rounded-lg outline-none">
+                        <option value="">Select Business Category</option>
+                        <option>Retail & Textiles (ஜவுளிக்கடைகள், காலணி, எலக்ட்ரானிக்ஸ் மற்றும் சூப்பர் மார்க்கெட்டுகள்)</option>
+                        <option>Hotels & Restaurants (தங்கும் விடுதிகள், உணவகங்கள் மற்றும் பேக்கரிகள்)</option>
+                        <option>Healthcare & Hospitals (மருத்துவமனை மற்றும் மருந்தகங்கள்)</option>
+                        <option>Beauty & Wellness (அழகு நிலையங்கள் மற்றும் ஆரோக்கிய மையங்கள்)</option>
+                        <option>Education & Others (கல்வி சார்ந்த சேவைகள் மற்றும் பிற வணிகங்கள்)</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-sm font-bold mb-2 text-gray-700">மாவட்டம் (District)</label>
+                    <select id="district" name="district" required class="w-full border border-gray-300 p-3 rounded-lg outline-none">
+                        <option>Colombo</option><option>Kandy</option><option>Jaffna</option><option>Vavuniya</option>
+                        <option>Batticaloa</option><option>Ampara</option><option>Kilinochchi</option>
+                        <option>Mannar</option><option>Mullaitivu</option><option>Other</option>
+                    </select>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl border border-dashed border-gray-400 text-center">
+                    <p class="text-sm text-gray-600 mb-4 font-bold">எப்படித் தொடங்க விரும்புகிறீர்கள்?</p>
+                    <button type="submit" class="w-full bg-green-600 text-white py-4 rounded-xl font-bold text-lg hover:bg-green-700 transition flex items-center justify-center gap-3">
+                        <i class="fab fa-whatsapp text-2xl"></i> 📲 இப்போதே ஆலோசனையைப் பெற
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-blue-950 text-white py-12 px-6">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-8 border-b border-blue-800 pb-8">
+            <div>
+                <h3 class="text-2xl font-bold mb-4">GrowUp Business Partner</h3>
+                <p class="text-blue-200">உங்கள் பிசினஸை ஒரு முறையான சிஸ்டமாக மாற்றி, அடுத்த கட்டத்திற்கு கொண்டு செல்லும் உங்கள் growup partner.</p>
+            </div>
+            <div class="space-y-3">
+                <p><i class="fas fa-phone mr-3 text-blue-400"></i> +94 77 902 9696</p>
+                <p><i class="fas fa-envelope mr-3 text-blue-400"></i> growuppartnerbusiness@gmail.com</p>
+                <p><i class="fas fa-clock mr-3 text-blue-400"></i> Mon - Sat: 9:00 AM - 6:00 PM</p>
+            </div>
+        </div>
+        <div class="text-center mt-8 text-sm text-blue-300">
+            &copy; 2026 GrowUp Business Partner. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script>
+    document.getElementById('whatsappForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+
+        const name = document.getElementById('name').value;
+        const bname = document.getElementById('bname').value;
+        const btype = document.getElementById('btype').value;
+        const district = document.getElementById('district').value;
+        
+        const message = `*Free Consultation Request*\n\nName: ${name}\nBusiness: ${bname}\nType: ${btype}\nDistrict: ${district}\n\nI want to transform my business in 112 days!`;
+        const whatsappUrl = `https://wa.me/94779029696?text=${encodeURIComponent(message)}`;
+
+        fetch("https://formspree.io/f/xlgovppb", {
+            method: "POST",
+            body: new FormData(e.target),
+            headers: {
+                'Accept': 'application/json'
+            }
+        }).then(response => {
+            window.open(whatsappUrl, '_blank');
+        }).catch(error => {
+            window.open(whatsappUrl, '_blank');
+        });
+    });
+    </script>
+
+</body>
+</html>
